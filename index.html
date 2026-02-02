@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>flashcards.fun</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #0f1220;
+      color: #eaeaf0;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 64px 24px;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin-bottom: 16px;
+      letter-spacing: -0.02em;
+    }
+
+    h2 {
+      margin-top: 56px;
+      font-size: 1.6rem;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      max-width: 700px;
+      color: #cfd2ff;
+    }
+
+    .tagline {
+      font-size: 1.2rem;
+      color: #aab0ff;
+      margin-bottom: 32px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 24px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: #181b34;
+      border-radius: 12px;
+      padding: 24px;
+    }
+
+    .link {
+      display: inline-block;
+      margin-top: 40px;
+      padding: 12px 20px;
+      border-radius: 8px;
+      background: #2a2f6b;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    .link:hover {
+      background: #353b8f;
+    }
+
+    footer {
+      margin-top: 80px;
+      color: #8b8fff;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>flashcards.fun</h1>
+    <p class="tagline">
+      A better way to revise. Simple, effective, and engaging.
+    </p>
+
+    <p>
+      flashcards.fun is built for students who want results without wasting time.
+      It combines proven learning methods with light game mechanics to keep you
+      consistent and focused.
+    </p>
+
+    <a
+      class="link"
+      href="https://flashcardsmadefun.vercel.app"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Open the app
+    </a>
+
+    <div class="features">
+      <div class="card">
+        <h2>Daily Trainer</h2>
+        <p>
+          Short daily sessions that adapt to you. Build a streak and revise what
+          matters most.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>Flappy Flashcards</h2>
+        <p>
+          A fast-paced mode inspired by Flappy Bird. Progress by answering
+          questions correctly.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>Shared Collections</h2>
+        <p>
+          Create your own flashcard sets or share them with others for group
+          revision.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>Smart Algorithm</h2>
+        <p>
+          Tracks mistakes and timing to resurface cards at the optimal moment.
+        </p>
+      </div>
+    </div>
+
+    <footer>
+      © flashcards.fun
+    </footer>
+  </div>
+</body>
+</html>
